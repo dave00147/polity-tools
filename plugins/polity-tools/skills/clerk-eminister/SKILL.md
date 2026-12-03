@@ -9,7 +9,7 @@ eMinister is OGA's record of every minister of the Word and Sacrament, commissio
 
 ## Getting in
 
-- The clerk signs in to the Stated Clerk Portal (https://ogaapps.pcusa.org/portal/) in Chrome. Never type a password; if a sign-in page appears, ask them to sign in.
+- The clerk signs in to the Stated Clerk Portal (https://ogaapps.pcusa.org/portal/) in Chrome. If a sign-in page appears, ask them to sign in, then carry on.
 - Go in through the portal: Programs > eMinister. Opening an eMinister address directly before the portal has loaded can leave the page blank. If a page won't load, go back to the portal home and use the menu.
 - eMinister's first page is a search form, with Tasks on the right:
   - Add/Restore Minister Member

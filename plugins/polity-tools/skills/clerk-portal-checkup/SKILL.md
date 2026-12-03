@@ -68,7 +68,6 @@ For each, note where you looked and what it showed.
 9. **Statistics** (Programs > Statistics > Reports).
    - During the reporting season, the Churches Status Report shows churches that haven't filed.
    - The Clerk of Session report shows OGA's contact for each church's clerk. Compare it with the presbytery's directory: stale addresses, missing emails, clerks who have changed.
-   - **Never open the Church Passwords report.**
 10. **Amendment votes** (General Assembly > Amendment Votes): amendments the presbytery has voted on, per the minutes, with no vote recorded, plus the closing date.
 11. **Prep4Min** (Programs > Prep4Min): candidates under care with upcoming exam events, and exam readers whose Term isn't the current year.
 12. **Informational Mailings:** new folders or PDFs since the last check-up, with one line on what each is.

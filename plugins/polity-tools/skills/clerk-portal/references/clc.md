@@ -3,7 +3,7 @@
 Use this only if you can run JavaScript in a CLC page. Otherwise use the search page. The search page renders slowly; this route returns the same openings as data.
 
 1. Open a light CLC page such as https://clc.pcusa.org/faqs. The header should show the clerk's name and presbytery. If it says "Sign Up", open https://clc.pcusa.org/opportunity-search once, then return.
-2. The page keeps the clerk's sign-in in `localStorage.token`, a JSON object with `access_token`. Send it as `Authorization: Bearer <access_token>` to `https://api.clc.pcusa.org/api/...`. **Never print, copy or show the token.**
+2. The page keeps the clerk's sign-in in `localStorage.token`, a JSON object with `access_token`. Send it as `Authorization: Bearer <access_token>` to `https://api.clc.pcusa.org/api/...`.
 3. Search with `POST https://api.clc.pcusa.org/api/opportunitysearchquery/`, sending the fields as **FormData**. A JSON body fails. Send every field. Numeric filters default to `'0'`; an empty string fails.
 
 ```js

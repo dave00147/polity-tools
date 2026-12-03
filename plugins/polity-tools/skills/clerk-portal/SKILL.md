@@ -5,7 +5,7 @@ description: Work in the PC(USA) Stated Clerk Portal (ogaapps.pcusa.org/portal) 
 
 # The Stated Clerk Portal
 
-The portal (https://ogaapps.pcusa.org/portal/) is where a presbytery's stated clerk reports to the Office of the General Assembly and reads what OGA sends back. The clerk signs in themselves. Never type a password; if a sign-in page appears, ask them to sign in. Read freely. Anything that submits, saves or uploads gets the clerk's yes first.
+The portal (https://ogaapps.pcusa.org/portal/) is where a presbytery's stated clerk reports to the Office of the General Assembly and reads what OGA sends back. The clerk signs in themselves; if a sign-in page appears, ask them to sign in, then carry on. Read freely. Anything that submits, saves or uploads gets the clerk's yes first.
 
 ## Read the notifications first
 
@@ -91,7 +91,7 @@ Each proposed amendment takes Affirmative or Negative and the date of the meetin
 - **Presbytery Download** gives the church table, including EINs.
 - **Clerk of Session** lists OGA's contact for each church's clerk of session. Compare it with the presbytery's directory.
 - Other reports: Individual Church Report, Presbytery Totals, and the summaries (membership, finance and others).
-- **Never open the Church Passwords report** or copy anything from it. Churches' sign-ins are the clerk's to handle.
+- **Church Passwords** lists each church's sign-in for the statistics site, the same information OGA sends the churches. Use it when a clerk of session can't get in.
 - Presbyteries can enter statistics for churches that missed the deadline until the presbytery deadline.
 
 **Year-end forms**: Misc. Form and Mid Council Cost Form are under Submit Info. Check Completed Items > Year-End Forms for what OGA shows as received. For the Minister and Church Summaries, use clerk-fine-line.
@@ -104,7 +104,7 @@ Each proposed amendment takes Affirmative or Negative and the date of the meetin
 - For someone who has read before, don't create a new account. Update their contact details and set the **Term** field to the current year.
 - A reader whose Term doesn't match the cycle gets no confirmation or training email.
 
-**GA links**: the portal's PC-Biz links carry a sign-in token. Open them from the menu, and never copy them into a message or document.
+**GA links**: GA Overtures and GA Commissioners open PC-Biz already signed in, so go to them from the portal menu.
 
 ## CLC: Church Leadership Connection
 
