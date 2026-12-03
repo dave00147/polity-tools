@@ -31,7 +31,9 @@ Where the directory and the presbytery's own records disagree, don't pick one. S
 
 ## Drafting
 
-1. Get the template text with `get_guide`. If the clerk has an earlier letter with their letterhead and signature block, use that as the base and keep its layout.
+1. **Ask for their last letter.** Say: "Do you have a recent letter of standing on your letterhead, as a Word file? Attach it and I'll write this one into a copy of it." Most clerks keep one per minister, and it carries the letterhead, seal, signature image and the presbytery's own wording.
+   - If they attach one, follow its layout and wording, changing only the facts.
+   - If they don't have one, use the template text from `get_guide`.
 2. Fill only facts you have. Leave anything missing as `[DATE RECEIVED]`-style blanks and list them.
 3. Keep the two rules the template rests on, quoted from the current text with `get_boo_section`:
    - D-7.0502: a presbytery shall not grant transfer of membership to a minister "while an inquiry or charges are pending."
@@ -39,7 +41,11 @@ Where the directory and the presbytery's own records disagree, don't pick one. S
 4. If the answer to "anything pending?" is yes, stop. A clean certificate can't be issued. D-7.0502 says the reasons "may be communicated by ... the stated clerk ... to the appropriate persons"; help the clerk decide with their presbytery's leadership what, if anything, to say, and say nothing about the matter in the draft itself.
 5. Date the letter, and keep the sentence that it speaks as of its date.
 
-If the user wants a Word file and you can create files, make a .docx; otherwise give the letter as plain text ready to paste onto letterhead.
+**Output.**
+- If you can create files and the clerk gave you a Word letter, save the new letter as a copy of that file, with the letterhead and signature block untouched and a new file name (the minister's name and the date). Never edit their original.
+- If you can create files but have no letter, make a .docx with the presbytery's name as a plain header and say where their letterhead should go.
+- If you can't create files, give the body as plain text to paste onto letterhead.
+- Never invent a letterhead, address, seal or signature line.
 
 ## Small things that matter
 
