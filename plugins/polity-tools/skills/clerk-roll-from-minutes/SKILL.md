@@ -80,7 +80,7 @@ One row per action, sorted by date:
 
 - **Date, Body and item:** the meeting date, and the body with the action number and page. For example, "COM 8/13, action 4, p. 3".
 - **To file:** the eMinister transaction, or "Church form", or "nothing to file".
-- **On OGA's record?:** fill it in when you have the Fine Line or the Minister Directory; otherwise leave it blank.
+- **On OGA's record?:** check each minister with `lookup_minister`. It reads the public directory, so there's no need to ask first. Use the Fine Line for churches and anyone the directory doesn't find. This also settles whether someone is a member of this presbytery or another.
 
 Under each row, quote the few words from the minutes that the row rests on, so the clerk can check it at a glance.
 
