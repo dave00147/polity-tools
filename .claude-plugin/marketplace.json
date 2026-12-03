@@ -1,0 +1,16 @@
+{
+  "name": "polity-tools",
+  "owner": {
+    "name": "Polity Tools"
+  },
+  "metadata": {
+    "description": "Tools for PC(USA) stated clerks: polity answers with real citations, the roll and the Fine Line, eMinister and the Stated Clerk Portal."
+  },
+  "plugins": [
+    {
+      "name": "polity-tools",
+      "source": "./plugins/polity-tools",
+      "description": "Skills for PC(USA) stated clerks plus the Polity Tools library: Book of Order, case law, advisory opinions, peer policies, the Fine Line and year-end roll work, eMinister and the Stated Clerk Portal."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "polity-tools",
+  "version": "0.1.0",
+  "description": "Skills for PC(USA) stated clerks plus the Polity Tools library: answer polity questions with real citations, review drafts, prepare meetings, review minutes, letters of standing, judicial process, policies from peers, the GA season, proof the Fine Line, find roll changes in minutes, file eMinister changes and work in the Stated Clerk Portal.",
+  "author": {
+    "name": "Polity Tools"
+  },
+  "homepage": "https://pcusatools.internetoutreachexperts.com",
+  "keywords": ["pcusa", "presbyterian", "stated clerk", "polity", "book of order", "eminister"]
+}

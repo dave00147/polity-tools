@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "polity-tools": {
+      "type": "http",
+      "url": "https://pcusatools.internetoutreachexperts.com/mcp"
+    }
+  }
+}
