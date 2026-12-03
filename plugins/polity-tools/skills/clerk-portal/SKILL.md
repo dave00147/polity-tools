@@ -137,5 +137,11 @@ The national record is what OGA prints in the Statistics, mails to pension and b
 
    Add one line on timing. Some changes show as soon as they're saved; others wait for OGA, or for the other presbytery in a transfer. Until then the record, the Fine Line and the Minister Directory can show the old information. Check again later with the portal's Reports.
 
+7. **Help the clerk keep a record.** A conversation isn't a filing cabinet. Offer two things:
+   - **The status list as a Word document or spreadsheet**: a running log with the date, person, transaction, source and result. Next time, ask for the log and add to it.
+   - **The PDF OGA makes for each submission,** saved where the clerk keeps the presbytery's records. In eMinister it's on the person's record under Minister Change Forms. For Mid Council and Church forms, it's in Submitted Forms, and in Completed Items once OGA has processed it.
+
+   Ask once where they keep these, then use that place.
+
 If you can't control a browser in this conversation (no Claude in Chrome), don't pretend to. Give the clerk the same list as numbered steps to do themselves, with every field value written out.
 <!-- records:end -->
