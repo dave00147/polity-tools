@@ -1,6 +1,6 @@
 ---
 name: clerk-portal
-description: Work in the PC(USA) Stated Clerk Portal (ogaapps.pcusa.org/portal) and the systems it links to - reading OGA's notifications and deadlines, the Reports (Fineline, Pending Minister Transfers, minister transactions), church and mid council change forms, presbytery and CPM moderator changes, amendment vote reporting, statistics and the year-end Misc. and Mid Council Cost forms, minister ID cards, Prep4Min exam readers, the public directories, and Church Leadership Connection (CLC) job searches. Use it whenever a stated clerk mentions the portal, OGA deadlines or notifications, a church change form, reporting amendment votes, which churches haven't filed statistics, church EINs, minister ID cards, exam readers, the COM or CPM moderator, CLC, or "find stated clerk / pastor openings". Minister record changes go to the clerk-eminister skill. Driving the portal needs Claude in Chrome with the clerk signed in; without it, give the clerk the steps.
+description: Work in the PC(USA) Stated Clerk Portal (ogaapps.pcusa.org/portal) and what it links to - report a new moderator, stated clerk, executive, CPM moderator or presbytery address (Mid Council Change Form); file a church change form (organized, dissolved, merged, new worshipping community, name, address or EIN); OGA notifications and deadlines; reports; amendment votes; statistics and the year-end Misc. and Mid Council Cost forms; minister ID cards; Prep4Min exam readers; the public directories; and Church Leadership Connection (CLC) job searches. Use it whenever a stated clerk mentions the portal, OGA deadlines, a new moderator or officer to report, a church change form, statistics or churches that haven't filed, church EINs, ID cards, exam readers, CLC, or "find stated clerk / pastor openings". Minister records go to clerk-eminister; a full sweep of what's overdue goes to clerk-portal-checkup. Needs Claude in Chrome with the clerk signed in; without it, give the clerk the steps.
 ---
 
 # The Stated Clerk Portal
@@ -42,19 +42,61 @@ If a page won't load, go back to the portal home and use the menu rather than ty
 
 ## Common jobs
 
-**Church changes** (Submit Info > Church): a new name or mailing address, a dissolution, merger or dismissal, or a new clerk of session. Read the form's fields first. Fill each one from the clerk's source (the minutes, or the church's own notice), show the clerk the entry, and submit only on their yes. Completed Items > Church Forms shows what went in.
+For a sweep of everything that's out of date or waiting, use clerk-portal-checkup first. It produces the list these jobs work from.
 
-**Moderators** (Submit Info): Presbytery Moderator and CPM Moderator are portal forms. The COM moderator is entered in CLC.
+### Officers: the Mid Council Change Form
 
-**Amendment votes** (General Assembly > Amendment Votes): enter the presbytery's vote on each proposed amendment from the minutes of the meeting that voted. Show the clerk the numbers before saving. The notifications give the closing date. For neutral summaries of the amendments themselves, use clerk-ga-season.
+Use it whenever an officer changes. OGA's public directory and its mailings go to whoever is on file, and moderators change every year, so this is the form that falls behind most often. It's under Submit Info > Mid Council (Presbytery Moderator and CPM Moderator in that menu open it with the type already chosen).
 
-**Statistics** (Programs > Statistics, then Reports):
+- **One form per change.** The change types are:
+  - Stated Clerk
+  - Executive
+  - SC and Exec. (for one person holding both)
+  - New CPM Moderator
+  - New Synod/Presbytery Moderator
+  - Synod/Presbytery Address
+  The COM moderator is reported in CLC, not here.
+- **Person forms ask for:**
+  - **Date Work Begins.** This is when the term starts, not the date of the election. If the presbytery installs in the fall "for the coming year", that's January 1; follow what the minutes or manual say.
+  - **Salutation:** Elder or Rev only.
+  - Name, then the person's own mailing address and (optionally) physical address.
+  - Email, phone, cell.
+  - **Notes.** Put the source there: "installed at the October 22 presbytery meeting". A late report is fine. Say so in Notes.
+- **The address form starts empty, and blanks can overwrite what OGA has.** Before submitting, copy the current mailing address, phone, email and website from the public Mid Council directory (https://ogaapps.pcusa.org/directories/#/mgb, pick the presbytery, click its name) and change only what's changing.
+- **The presbytery's CPM may go by another name**, such as a preparation-for-ministry subcommittee of COM. Its moderator is still reported as CPM Moderator.
+- **After Add, the form clears and shows a green "Your form has been submitted" bar.** Check Tasks > Submitted Forms. It shows one form per page, so use the next-page arrow. Forms stay there until OGA processes them, then move to the portal's Completed Items > Mid Council Forms, and the public directory updates.
+
+### Church changes (Submit Info > Church)
+
+- **Types:**
+  - Newly Organized
+  - Chartering an NCD, NCD Applying for a PIN, Delete NCD
+  - Add or Delete a New Worshipping Community
+  - Dissolved
+  - Received From or Dismissed to Another Denomination
+  - Merger
+  - Other (for a name, address, location, EIN or contact change)
+- **Fields:** PIN, church name, mailing address, location, EIN, phone/email, name change, location change, notes.
+- **Take every value from the presbytery's action** (meeting date and action number in Notes) or the church's own notice.
+- **Dissolutions, dismissals and mergers are decided by the presbytery.** The form only reports them, so don't file one before the action is in the minutes.
+- **Completed Items > Church Forms** keeps every processed form. Use it to check that each church action in the minutes was filed.
+
+### Amendment votes (General Assembly > Amendment Votes)
+
+Each proposed amendment takes Affirmative or Negative and the date of the meeting that voted. Enter them from that meeting's minutes, show the clerk, then Save. The amendments are different every two years; for summaries of them use clerk-ga-season.
+
+### Statistics (Programs > Statistics, then Reports)
+
 - **Churches Status Report** shows which congregations have and haven't filed. During the church season, offer to draft a reminder to the clerks of session who haven't filed. Draft it only; the clerk sends it.
 - **Presbytery Download** gives the church table, including EINs.
-- Other reports: Clerk of Session, Church Passwords, Individual Church Report, Presbytery Totals, and the summaries (membership, finance and others).
+- **Clerk of Session** lists OGA's contact for each church's clerk of session. Compare it with the presbytery's directory.
+- Other reports: Individual Church Report, Presbytery Totals, and the summaries (membership, finance and others).
+- **Never open the Church Passwords report** or copy anything from it. Churches' sign-ins are the clerk's to handle.
 - Presbyteries can enter statistics for churches that missed the deadline until the presbytery deadline.
 
 **Year-end forms**: Misc. Form and Mid Council Cost Form are under Submit Info. Check Completed Items > Year-End Forms for what OGA shows as received. For the Minister and Church Summaries, use clerk-fine-line.
+
+### Other jobs
 
 **Minister ID cards**: the clerk selects names by OGA's date (Submit Info > Minister ID Card Request). OGA then posts a PDF in Informational Mailings. Remind the clerk to print at 100%, not "fit to page".
 

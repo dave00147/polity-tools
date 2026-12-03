@@ -1,6 +1,6 @@
 # Polity Tools for Claude
 
-A plugin for PC(USA) stated clerks. It adds the Polity Tools library (a connector) and twelve skills to Claude.
+A plugin for PC(USA) stated clerks. It adds the Polity Tools library (a connector) and thirteen skills to Claude.
 
 ## What it does
 
@@ -20,9 +20,10 @@ The roll and the national record:
 - **clerk-roll-from-minutes**: read presbytery, COM and commission minutes and list every roll change with its date and action number
 - **clerk-fine-line**: proof the Fine Line and the year-end Minister and Church Summaries against the presbytery's records, and build a corrections list
 - **clerk-eminister**: file minister and CRE changes in eMinister, one approved change at a time; look up ordination dates and call history
-- **clerk-portal**: the Stated Clerk Portal (notifications, reports, church and moderator forms, amendment votes, statistics, ID cards, exam readers) and CLC searches
+- **clerk-portal**: the Stated Clerk Portal (officer changes on the Mid Council Change Form, church change forms, notifications, reports, statistics, ID cards, exam readers) and CLC searches
+- **clerk-portal-checkup**: a read-only sweep of what OGA has against what the presbytery has done (officers never reported, transfers waiting, deaths not filed, forms never processed, calls with no CLC record, stale contacts) with a short list of what needs attention
 
-The last two drive the browser, so they need **Claude in Chrome** (the side panel, on a paid Claude plan) with you signed in to the portal yourself. Claude never types your password, and it asks before every submission. Without Chrome, it gives you the steps to do by hand.
+The last three drive the browser, so they need **Claude in Chrome** (the side panel, on a paid Claude plan) with you signed in to the portal yourself. Claude never types your password, and it asks before every submission. Without Chrome, it gives you the steps to do by hand.
 
 ## Setting up
 
