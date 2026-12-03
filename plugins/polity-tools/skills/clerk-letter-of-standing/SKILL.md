@@ -21,7 +21,7 @@ Ask, or work out from the request:
 | Fact | Where to get it |
 |---|---|
 | Full name as on the roll, and title | The presbytery's roll or directory (ask the clerk) |
-| Ordination date and ordaining presbytery | The public PC(USA) Minister Directory at https://ogaapps.pcusa.org/directories/#/minister (search by name, then click the name to see "Ordained by ..." and the call history). If you can't open web pages here, ask the clerk to look it up or paste the entry. |
+| Ordination date and ordaining presbytery | The public PC(USA) Minister Directory. Use `lookup_minister` from Polity Tools, which reads it live and gives the ordination and every call with dates. Without Polity Tools, open https://ogaapps.pcusa.org/directories/#/minister and click the name, or ask the clerk to paste the entry. |
 | Date and manner of joining this presbytery (transfer, ordination, reception from another denomination) | The presbytery's minutes or roll (ask the clerk) |
 | Current position: installed or temporary pastor, validated ministry, member-at-large, honorably retired | The roll, or the directory's "(Current)" call |
 | No inquiry initiated, no charges pending, no censure | **Only the clerk can certify this.** Ask directly: "Is any inquiry or charge pending, or any censure in force?" Never assume the answer. |
